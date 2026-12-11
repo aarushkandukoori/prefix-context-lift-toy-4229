@@ -1,0 +1,14 @@
+{
+  "n_prompts": 400,
+  "budget": 256,
+  "topk": 80,
+  "short_nonterm": 0.537,
+  "short_tok90": 0.074,
+  "short_ovl90": 0.825,
+  "mixed_nonterm": 0.53,
+  "mixed_tok90": 0.138,
+  "mixed_ovl90": 0.762,
+  "long_nonterm": 0.498,
+  "long_tok90": 0.447,
+  "long_ovl90": 0.863
+}
